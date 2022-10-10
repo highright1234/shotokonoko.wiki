@@ -14,3 +14,7 @@ plugin.yml
 libraries:
   - io.github.highright1234:shotokonoko:VERSION
 ```
+
+Shotokonoko requires [MCCoroutine](https://github.com/Shynixn/MCCoroutine)   
+Shotokonoko doesn't support [HeartbeatCoroutines](https://github.com/monun/heartbeat-coroutines)   
+also it won't support that
