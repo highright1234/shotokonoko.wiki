@@ -1,5 +1,3 @@
-### 
- * 
 ### Listening
  * [listen](https://github.com/highright1234/shotokonoko/wiki/Listening-listen)
  * [events](https://github.com/highright1234/shotokonoko/wiki/Listening-events)
