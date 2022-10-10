@@ -4,5 +4,4 @@
 ### TimeOut
  * [usage](https://github.com/highright1234/shotokonoko/wiki/TimeOut-usage)
 ### CoolDowning
- * [constructor](https://github.com/highright1234/shotokonoko/wiki/CoolDowning-constructor)
  * [usage](https://github.com/highright1234/shotokonoko/wiki/CoolDowning-usage)
