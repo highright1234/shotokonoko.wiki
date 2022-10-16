@@ -1,5 +1,5 @@
 ```kt
 override suspend fun onEnableAsync() {
-  Shotokonoko.plugin = this
+  Shotokonoko.register(this)
 }
 ```
