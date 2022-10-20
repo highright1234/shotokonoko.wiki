@@ -7,3 +7,5 @@
  * [usage](https://github.com/highright1234/shotokonoko/wiki/TimeOut-usage)
 ### CoolDowning
  * [usage](https://github.com/highright1234/shotokonoko/wiki/CoolDowning-usage)
+### PlaceholderAPI
+ * [usage](https://github.com/highright1234/shotokonoko/wiki/PlaceholderAPI-usage)
