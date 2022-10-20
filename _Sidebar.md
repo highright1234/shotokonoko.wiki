@@ -1,6 +1,5 @@
 ## Settings
  * [dependency](https://github.com/highright1234/shotokonoko/wiki/Settings-dependency)
- * [init](https://github.com/highright1234/shotokonoko/wiki/Settings-init)
 ### Listening
  * [listen](https://github.com/highright1234/shotokonoko/wiki/Listening-listen)
  * [ChatScanner](https://github.com/highright1234/shotokonoko/wiki/Listening-ChatScanner)
