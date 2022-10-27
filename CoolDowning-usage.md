@@ -1,9 +1,10 @@
 ```kt
-private val coolDownAttribute = CoolDownAttribute<Player>(5000L)
+private val cooldownAttribute = CooldownAttribute<Player>(5000L)
 fun on(event: PlayerInteractAtEntityEvent) {
   if (event.rightClicked.name != "NPC") return
-  coolDownAttribute.withCoolDown(player) {
+  cooldownAttribute.withCooldown(player) {
     player.sendMessage("${it}ms left")
+    return
   }
   ...
 }
