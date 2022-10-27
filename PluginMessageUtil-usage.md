@@ -3,7 +3,7 @@ PluginMessageUtil.listen(MessageChannel("example:main")) {
   Bukkit.broadcast(text(readUTF()))
 }
 
-bytes {
+PluginMessageUtil.bytes {
   writeUTF("Hello, World!")
 }
 ```
