@@ -9,3 +9,9 @@
  * [usage](https://github.com/highright1234/shotokonoko/wiki/CoolDowning-usage)
 ### PlaceholderAPI
  * [usage](https://github.com/highright1234/shotokonoko/wiki/PlaceholderAPI-usage)
+### DynamicLoader
+ * [usage](https://github.com/highright1234/shotokonoko/wiki/DynamicLoader-usage)
+### PluginMessageUtil
+ * [usage](https://github.com/highright1234/shotokonoko/wiki/PluginMessageUtil-usage)
+### BungeeUtil
+ * [usage](https://github.com/highright1234/shotokonoko/wiki/BungeeUtil-usage)
