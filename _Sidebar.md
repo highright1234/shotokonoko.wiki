@@ -16,7 +16,7 @@
 
 # Bukkit
 ### PlaceholderAPI
- * [usage](https://github.com/highright1234/shotokonoko/wiki/PlaceholderAPI-usage
+ * [usage](https://github.com/highright1234/shotokonoko/wiki/PlaceholderAPI-usage)
 ### BungeeUtil
  * [usage](https://github.com/highright1234/shotokonoko/wiki/BungeeUtil-usage)
 
