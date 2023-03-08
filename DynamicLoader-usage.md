@@ -1,3 +1,8 @@
+
+Actually, it is possible to do same with paper-plugin
+but some of libraries(tap, kommand, shotokonoko) are not working on them.
+if paperplugin is stable it will be removed
+
 ```kt
 override fun onLoad() {
     DynamicLoader.load(
