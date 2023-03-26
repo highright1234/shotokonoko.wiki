@@ -22,6 +22,7 @@ papi {
         }
     }
 }
+ppapi("%placeholder_asdf%")
 ```
 It looks like kommand code.   
 also it doesn't throw exception when PlaceholderAPI doesn't exist   
